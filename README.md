@@ -64,6 +64,12 @@ For an existing installation, read [Protect an existing database](#protect-an-ex
 - `uv`
 - Node.js and npm
 
+### Install prerequisite tools
+
+- Install [Python 3.11 or later](https://www.python.org/downloads/).
+- Install [`uv`](https://docs.astral.sh/uv/getting-started/installation/).
+- Install [Node.js](https://nodejs.org/en/download/); npm is included with the standard Node.js installation.
+
 The frontend package declares no project-wide Node.js version. To satisfy the engine ranges of the locked build and test tools, including the optional WebAssembly binding, use:
 
 - Node.js 20.19+ within 20.x
