@@ -1,0 +1,6 @@
+fastapi
+pydantic
+uvicorn
+pytest
+httpx
+sqlalchemy>=2.0,<2.1
